@@ -1,2 +1,4 @@
 # Pywhatkit
-Python pywhatkit library
+Python pywhatkit library and its functionailty
+
+Understnading the workflow
